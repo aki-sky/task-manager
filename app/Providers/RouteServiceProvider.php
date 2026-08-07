@@ -17,7 +17,11 @@ class RouteServiceProvider extends ServiceProvider
      *
      * @var string
      */
+<<<<<<< HEAD
     public const HOME = '/tasks';
+=======
+    public const HOME = '/contacts';
+>>>>>>> 12db387 (Initial commit)
 
     /**
      * Define your route model bindings, pattern filters, and other route configuration.
