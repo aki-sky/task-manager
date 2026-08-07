@@ -22,7 +22,7 @@
 
 ```
 1. リポジトリをクローン
-   git clone XXXXXXXXXXXXXXXX
+   git clone git@github.com:aki-sky/contact-form-app.git
 
 2. .envファイルの準備
    cp .env.example .env
